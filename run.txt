@@ -1,0 +1,3 @@
+gpt-dirmap.bat "C:\Your\Folder" > filemap.txt
+
+python dirmap.py "C:\Your\Folder" --max-depth 4 > filemap_py.txt
